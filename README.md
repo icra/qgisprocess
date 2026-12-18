@@ -1,3 +1,5 @@
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/qgisprocess?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/qgisprocess)
+
 # qgisprocess for Python
 
 Discover and run QGIS Processing algorithms from Python or the terminal. The
